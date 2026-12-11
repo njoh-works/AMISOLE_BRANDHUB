@@ -46,9 +46,10 @@ button { font: inherit; color: inherit; }
 .display { font: 400 var(--f-display)/1.1 var(--serif); margin: 0; text-wrap: balance; }
 .title { font: 400 var(--f-title)/1.2 var(--serif); margin: 0; text-wrap: balance; }
 .opener { font: italic 400 var(--f-opener)/1.2 var(--sans); margin: 0; }
-.body { font: 400 var(--f-body)/1.5 var(--sans); margin: 0; max-width: 60ch; }
+.body { font: 400 var(--f-body)/1.5 var(--sans); margin: 0; max-width: 50ch; }
 .label { font: 400 var(--f-label)/1.4 var(--sans); text-transform: uppercase; margin: 0; }
-.caption { font: 400 var(--f-label)/1.5 var(--sans); margin: 0; color: var(--muted); }
+.caption { font: 400 var(--f-label)/1.5 var(--sans); margin: 0; color: var(--muted); max-width: 40ch; }
+.caption.c12, .caption.c14 { max-width: none; }
 .muted { color: var(--muted); }
 
 /* the grid */
@@ -368,8 +369,8 @@ body.editing .toast { position: fixed; right: var(--m); top: var(--m); z-index: 
     <div class="ph c4"><img src="assets/mood/garden-reader.jpg" alt="Reading in a shaded garden" loading="lazy"></div>
   </div>
   <div class="grid space-t">
-    <div class="c3 hair"><p class="label">Do</p><p class="caption" style="margin-top:6px">Real skin and film warmth. Product worn, not posed. Square corners. One dominant image per layout.</p></div>
-    <div class="c4 hair"><p class="label">Don’t</p><p class="caption" style="margin-top:6px">Literal or illustrated suns, sunset clichés, sports or gear staging, heavy retouching, neon grading.</p></div>
+    <div class="c3 hair"><p class="label">Do</p><p class="caption" style="margin-top:6px">Real skin and film warmth. Product worn, not posed. Square corners.<br>One dominant image per layout.</p></div>
+    <div class="c4 hair"><p class="label">Don’t</p><p class="caption" style="margin-top:6px">Literal or illustrated suns, sunset clichés, sports or gear staging,<br>heavy retouching, neon grading.</p></div>
     <p class="caption c12" style="grid-row:1">Moodboard images are references from the brand deck,<br>cleared for internal use only. Replace them with commissioned<br>photography before sharing this page outside the company.</p>
   </div>
 </section>
@@ -440,7 +441,7 @@ body.editing .toast { position: fixed; right: var(--m); top: var(--m); z-index: 
   </div>
   <div class="grid" style="margin-top:calc(var(--u) * 85);align-items:start">
     <div class="c1"><img src="assets/logos/amisole-wordmark-paper.svg" alt="Amisolè" style="display:block;width:max(120px, calc(var(--u) * 206));margin-top:calc(var(--u) * 3)"></div>
-    <div class="c3"><p class="label" style="opacity:.7">Brand contact</p><p class="body" data-edit="contact.name">[Name]</p><p class="body" data-edit="contact.email">[email@amisole.com]</p></div>
+    <div class="c3"><p class="label" style="opacity:.7">Brand contact</p><p class="body" data-edit="contact.name">Jonas Kierkegaard</p><p class="body" data-edit="contact.email">jonas@amisole.com</p></div>
     <div class="c4" style="display:flex;flex-direction:column;align-items:flex-end;gap:6px"><a class="link" data-link="deck" href="#" target="_blank" rel="noopener" hidden>Partner deck</a><a class="link" data-link="guidelines" href="#" target="_blank" rel="noopener" hidden>Brand guidelines (PDF)</a></div>
   </div>
   <div style="height:calc(var(--u) * 60)"></div>
